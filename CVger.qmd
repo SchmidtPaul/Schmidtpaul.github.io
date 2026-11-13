@@ -117,7 +117,7 @@ cv_emit_skills("ger")
 
 ```{r}
 #| output: asis
-cv_emit_workshops()
+cv_emit_workshops("ger")
 ```
 
 # Publikationen

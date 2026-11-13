@@ -127,16 +127,27 @@ sheet_url <- "https://docs.google.com/spreadsheets/d/1wSK6RiqaAWFqxaAd8VlXA4v0LQ
 
 ws <- read_sheet(sheet_url, sheet = "Main")
 
-cv$workshops <- ws %>%
-  transmute(
-    title = Title,
-    location = coalesce(Label_Location, ""),
-    date = coalesce(Label_Time, "")
-  )
+# Je Sprache eigene Workshop-Liste: der englische CV nimmt `Title_forcedEng`
+# (title_eng aus workshops.yml, sonst title) und englische Monatskuerzel.
+# `Label_Time` aus dem Sheet ist deutsch ("2026 Okt", "2027 Mrz") und wird
+# deshalb nur im deutschen CV verwendet.
+month_eng <- c("Jan", "Feb", "Mar", "Apr", "May", "Jun",
+               "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+label_time_eng <- function(x) {
+  d <- as.Date(x)
+  ifelse(is.na(d), NA_character_,
+         paste(format(d, "%Y"), month_eng[as.integer(format(d, "%m"))]))
+}
 
-# Gruppierung pro Jahr (nur für Darstellung)
-if (nrow(cv$workshops) > 0) {
-  cv$workshops_wide <- cv$workshops %>%
+workshops_wide <- function(df) {
+  if (nrow(df) == 0) {
+    return(tibble::tibble(
+      title = character(),
+      location = character(),
+      date = character()
+    ))
+  }
+  df %>%
     mutate(
       year = substr(date, 1, 4),
       detail = paste0(date, " — ", title, " — ", location)
@@ -153,13 +164,23 @@ if (nrow(cv$workshops) > 0) {
       description = "",
       dplyr::across(starts_with("detail"))
     )
-} else {
-  cv$workshops_wide <- tibble::tibble(
-    title = character(),
-    location = character(),
-    date = character()
-  )
 }
+
+cv$workshops <- list(
+  ger = ws %>%
+    transmute(
+      title = Title,
+      location = coalesce(Label_Location, ""),
+      date = coalesce(Label_Time, "")
+    ),
+  eng = ws %>%
+    transmute(
+      title = coalesce(Title_forcedEng, Title),
+      location = coalesce(Label_Location, ""),
+      date = coalesce(label_time_eng(Date_From), Label_Time, "")
+    )
+)
+cv$workshops_wide <- lapply(cv$workshops, workshops_wide)
 
 
 # -------------------- Emit-Funktionen für die .qmd --------------------
@@ -200,8 +221,8 @@ cv_emit_skills <- function(lang = "eng") {
   )
 }
 
-cv_emit_workshops <- function() {
-  df <- cv$workshops_wide
+cv_emit_workshops <- function(lang = "eng") {
+  df <- cv$workshops_wide[[lang]]
   if (nrow(df) == 0) {
     return(invisible(NULL))
   }
