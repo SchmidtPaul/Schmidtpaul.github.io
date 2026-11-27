@@ -4,8 +4,10 @@ project:
   render:
     - "index.qmd"
   resources:
-    - "CV/"
-    - "src/"
+    # CV/ und src/ werden nicht mehr kopiert (Quellen; die Seite verlinkt Evaluationen und CV
+    # auf github.com/.../blob/main). src/styles.css bringt Quarto als css: selbst mit.
+    # Die Beispielkapitel bleiben unter ihrer bisherigen URL erreichbar.
+    - "src/Beispielkapitel_*.pdf"
     - "img/"
     # Ohne diesen Ausschluss kopiert Quarto .claude/ (inkl. der Git-Worktrees von
     # Claude-Code-Sessions, zweistellige MB) nach docs/ und damit potenziell online.

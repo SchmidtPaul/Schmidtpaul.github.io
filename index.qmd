@@ -111,7 +111,7 @@ Ich mag es, wenn komplizierte Methoden verständlich erklärt werden, wenn Ergeb
 
 ---
 
-## Talks
+## Talks {#talks}
 
 Slides of my talks, to view online. Talks given in German keep their German title.
 
