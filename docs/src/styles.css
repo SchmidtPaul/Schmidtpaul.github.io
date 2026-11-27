@@ -323,3 +323,37 @@ a:link, a:visited, a:hover, a:active {
 .rpkg-ic i {
   color: #00923f !important;
 }
+
+/* Talks section */
+.talks ul {
+  list-style: none;
+  padding-left: 0;
+}
+.talks li {
+  margin-bottom: 0.9rem;
+  padding-left: 0.75rem;
+  border-left: 3px solid #00923f;
+  line-height: 1.45;
+}
+.talk-meta {
+  color: #6c757d;
+  font-size: 0.9em;
+}
+.talk-link a {
+  display: inline-block;
+  margin-top: 0.25rem;
+  margin-right: 0.35rem;
+  padding: 0.05rem 0.55rem;
+  font-size: 0.85em;
+  border: 1px solid #00923f;
+  border-radius: 4px;
+  text-decoration: none;
+}
+.talk-link a:hover {
+  background: #00923f;
+  color: #f8f9fa !important;
+}
+.talk-link a:hover i,
+.talk-link a:hover svg {
+  color: #f8f9fa !important;
+}

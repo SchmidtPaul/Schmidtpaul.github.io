@@ -89,6 +89,24 @@ Ich mag es, wenn komplizierte Methoden verständlich erklärt werden, wenn Ergeb
 
 ---
 
+## Talks
+
+Slides of my talks, to view online or download as PDF. Talks given in German keep their German title.
+
+::: {.talks}
+- **Erst einzeln, dann gemeinsam: Versuchsserien zweistufig auswerten** - und was das mit Meta-Analyse zu tun hat\
+  [25.11.2026 · Workshop On-Farm-Experimente, HfWU Nürtingen]{.talk-meta}\
+  [[{{< fa display >}} Online](https://schmidtpaul.github.io/talks/2026-versuchsserien-zweistufig/)]{.talk-link}
+- **Wiederholung und Randomisation - warum beide zusammengehören**\
+  [25.11.2026 · Workshop On-Farm-Experimente, HfWU Nürtingen]{.talk-meta}\
+  [[{{< fa display >}} Online](https://schmidtpaul.github.io/talks/2026-wiederholung-randomisation/)]{.talk-link}
+- **Wiederholungen in landwirtschaftlichen Feldversuchen - Bedeutung und Definition**\
+  [28.11.2025 · Workshop On-Farm-Experimente, LWK Niedersachsen, Hannover]{.talk-meta}\
+  [[{{< fa display >}} Online](https://schmidtpaul.github.io/talks/2025-wiederholungen-feldversuche/)]{.talk-link} [[{{< fa file-pdf >}} PDF](https://schmidtpaul.github.io/talks/2025-wiederholungen-feldversuche/schmidt-2025-wiederholungen-feldversuche.pdf)]{.talk-link}
+:::
+
+---
+
 ## Favorite R Packages
 
 ::: {.rpkgs}
