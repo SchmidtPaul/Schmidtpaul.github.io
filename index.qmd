@@ -111,18 +111,18 @@ Ich mag es, wenn komplizierte Methoden verständlich erklärt werden, wenn Ergeb
 
 ---
 
-## Talks {#talks}
+## Talks with Public Slides {#talks}
 
-Slides of my talks, to view online. Talks given in German keep their German title.
+A selection of my talks whose slides are publicly available, to view online. The flag shows the language of the slides; German talks keep their German title.
 
 ::: {.talks}
-- **Erst einzeln, dann gemeinsam: Versuchsserien zweistufig auswerten** - und was das mit Meta-Analyse zu tun hat\
+- {{< iconify flag:de-4x3 label="Slides in German" title="Slides in German" >}} **Erst einzeln, dann gemeinsam: Versuchsserien zweistufig auswerten** - und was das mit Meta-Analyse zu tun hat\
   [25.11.2026 · Workshop On-Farm-Experimente, HfWU Nürtingen]{.talk-meta}\
   [[{{< fa display >}} Online](https://schmidtpaul.github.io/talks/2026-versuchsserien-zweistufig/)]{.talk-link}
-- **Wiederholung und Randomisation - warum beide zusammengehören**\
+- {{< iconify flag:de-4x3 label="Slides in German" title="Slides in German" >}} **Wiederholung und Randomisation - warum beide zusammengehören**\
   [25.11.2026 · Workshop On-Farm-Experimente, HfWU Nürtingen]{.talk-meta}\
   [[{{< fa display >}} Online](https://schmidtpaul.github.io/talks/2026-wiederholung-randomisation/)]{.talk-link}
-- **Wiederholungen in landwirtschaftlichen Feldversuchen - Bedeutung und Definition**\
+- {{< iconify flag:de-4x3 label="Slides in German" title="Slides in German" >}} **Wiederholungen in landwirtschaftlichen Feldversuchen - Bedeutung und Definition**\
   [28.11.2025 · Workshop On-Farm-Experimente, LWK Niedersachsen, Hannover]{.talk-meta}\
   [[{{< fa display >}} Online](https://schmidtpaul.github.io/talks/2025-wiederholungen-feldversuche/)]{.talk-link}
 :::
